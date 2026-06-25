@@ -41,7 +41,7 @@ async function handleLogin(event) {
     const password = event.target[1].value;
 
     try {
-        const response = await fetch('http://localhost:5000/api/auth/login', {
+        const response = await fetch('https://scholarhub-backend-d61z.onrender.com/', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ email, password })
@@ -81,7 +81,7 @@ async function handleSignup(event) {
     }
 
     try {
-        const response = await fetch('http://localhost:5000/api/auth/signup', {
+        const response = await fetch('https://scholarhub-backend-d61z.onrender.com/', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ fullName, email, suc, password, role })
